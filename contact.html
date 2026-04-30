@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Lyla Jones</title>
+  <meta name="description" content="Get in touch with Lyla Jones.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ====================================================
+       NAV
+  ===================================================== -->
+  <nav>
+    <a href="index.html" class="nav-brand">Lyla Jones</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    <div class="mobile-menu" role="navigation">
+      <a href="index.html">Home</a>
+      <a href="experience.html">Experience</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ====================================================
+       HERO IMAGE
+  ===================================================== -->
+  <section class="hero-image">
+    <div class="hero-image-bg" style="background-image: url('assets/hero-contact.jpg')"></div>
+    <div class="hero-image-content">
+      <span class="hero-tagline hero-animate">Get in Touch</span>
+      <h1 class="hero-name hero-animate" style="transition-delay:.1s">Let&rsquo;s Connect.</h1>
+    </div>
+    <div class="hero-year hero-animate" style="transition-delay:.2s">2025</div>
+  </section>
+
+  <!-- ====================================================
+       CONTACT HERO SECTION — two column
+  ===================================================== -->
+  <section class="contact-hero-section">
+    <div class="container">
+      <div class="contact-hero-grid">
+
+        <!-- LEFT: LET'S TALK + intro -->
+        <div class="fade-in-target">
+          <span class="section-label">/ Get in Touch</span>
+          <h2 class="contact-bighead">LET&rsquo;S<br>TALK.</h2>
+          <p class="contact-intro-para">Whether you&rsquo;re building a team, looking for someone who brings both precision and warmth to client relationships, or curious about what it looks like when sales instincts meet creative thinking &mdash; I&rsquo;d love to talk.</p>
+        </div>
+
+        <!-- RIGHT: Contact details + References -->
+        <div class="fade-in-target" style="transition-delay:.12s">
+          <h3 class="contact-col-heading">Reach Out</h3>
+
+          <div class="contact-items">
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">📞</div>
+              <a href="tel:+14159440641">(415) 944-0641</a>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">✉️</div>
+              <a href="mailto:lylaries@gmail.com">lylaries@gmail.com</a>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">🔗</div>
+              <a href="https://www.linkedin.com/in/lylajones/" target="_blank" rel="noopener noreferrer">linkedin.com/in/lylajones</a>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">🌐</div>
+              <a href="https://lylajonesart.squarespace.com" target="_blank" rel="noopener noreferrer">lylajonesart.squarespace.com</a>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       CONTACT FORM — full width
+  ===================================================== -->
+  <section class="contact-form-section">
+    <div class="container">
+
+      <h2 class="contact-form-heading fade-in-target">Send a Message</h2>
+
+      <form class="contact-form fade-in-target" action="mailto:lylaries@gmail.com" method="post" enctype="text/plain" style="transition-delay:.1s">
+
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="What's on your mind?" required></textarea>
+        </div>
+
+        <button type="submit" class="form-submit">Send a Message &rarr;</button>
+
+      </form>
+    </div>
+  </section>
+
+  <footer><p>&copy; 2025 Lyla Jones</p></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
