@@ -248,19 +248,6 @@ nav {
   color: var(--bg);
 }
 
-.hero-year {
-  position: absolute;
-  bottom: 3.5rem;
-  right: var(--pad);
-  z-index: 1;
-  font-family: var(--font-sub);
-  font-size: 0.6rem;
-  font-weight: 600;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-}
-
 /* ============================================================
    MARQUEE STRIP
    ============================================================ */
@@ -965,7 +952,6 @@ footer {
   .hero-image--full { height: 82vh; }
   .hero-name { font-size: clamp(3.5rem, 17vw, 6rem); }
   .hero-image-content { padding: 2.5rem var(--pad) 3rem; }
-  .hero-year { bottom: 3rem; }
 
   .contact-bighead { font-size: clamp(3rem, 13vw, 6rem); }
 
